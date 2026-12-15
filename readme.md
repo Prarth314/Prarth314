@@ -4,9 +4,9 @@
 
 I'm a **Computer Science student at Texas A&M University**, graduating in **May 2028**, building across web, mobile, desktop, and applied AI systems.
 
-I'm an **AI Developer at RevUp AI**, **Co-Founder & Lead Engineer at Eldhamshire LLC**, and **Project Manager at Aggie Coding Club**. Previously, I worked as a **Full-Stack Software Engineer Intern at College Card LLC**.
+I'm the **CTO & Co-Founder of Eldhamshire LLC**, an **AI Developer at RevUp AI**, and a **Project Manager at Aggie Coding Club**. Previously, I worked as a **Full Stack Developer Intern at College Card**.
 
-My work connects product design with the engineering underneath it: interfaces, APIs, databases, computer vision, local speech processing, and reproducible computation. I care about making technology useful and accessible, with clear boundaries around what a system can do.
+My work connects product design with the engineering underneath it: interfaces, APIs, databases, computer vision, local speech processing, and reproducible computation. I'm driven by finding meaningful, often overlooked ways to serve people—a motivation that also runs through my teaching, mentoring, and accessibility projects.
 
 **Open to software engineering internships and applied AI roles.**
 
@@ -16,12 +16,15 @@ My work connects product design with the engineering underneath it: interfaces, 
 
 ## 💼 Experience & Leadership
 
-| Role                                    | Organization      | Dates            | What I work on                                                                                                                                 |
-| --------------------------------------- | ----------------- | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **AI Developer**                        | RevUp AI          | Jul 2026–present | Test agentic AI security policies across tools and operating systems, investigate access-control failures, and document reproducible findings. |
-| **Co-Founder & Lead Engineer**          | Eldhamshire LLC   | Jun 2026–present | Co-develop RealU with my cofounder across the mobile frontend, backend, database, and product experience.                                      |
-| **Full-Stack Software Engineer Intern** | College Card LLC  | Feb–May 2026     | Contributed to web and mobile platforms, payment processing, and a cross-platform referral program.                                            |
-| **Project Manager**                     | Aggie Coding Club | Jan 2026–present | Help lead a 10-engineer Cognihood team with my co-PM, contributing UI/UX design and facial-landmark analysis.                                  |
+| Role                              | Organization      | Dates             | What I work on                                                                                                                                                                                        |
+| --------------------------------- | ----------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **CTO & Co-Founder**              | Eldhamshire LLC   | Jun 2026–present  | Lead technology strategy, architecture, engineering priorities, and product development; build RealU with my cofounder across mobile, backend, and data.                                              |
+| **AI Developer · Intern**         | RevUp AI          | Jul 2026–present  | Research enterprise AI threats, LLM and developer-tool risks, agentic attack surfaces, and governance gaps; contribute research and product ideas to RevSec Shield and support go-to-market research. |
+| **Project Manager**               | Aggie Coding Club | Jan 2026–present  | Help lead a 10-engineer Cognihood team with my co-PM; coordinate sprint planning, technical delegation, and mentoring while contributing UI/UX and computer vision.                                   |
+| **Full Stack Developer · Intern** | College Card      | Feb–Jun 2026      | Delivered web/mobile features, worked on payment processing in Java and C++, and built a cross-platform referral workflow spanning code generation, database tracking, attribution, and UI.           |
+| **Teacher · Part-time**           | ANK               | Nov 2021–Jul 2022 | Teaching experience in Delhi, India.                                                                                                                                                                  |
+
+[Full experience on LinkedIn](https://www.linkedin.com/in/prarth-gupta-97181027a/details/experience/)
 
 ---
 
@@ -87,7 +90,7 @@ A research workspace connecting private projects, immutable dataset versions, bo
 
 A desktop voice workspace for developers: record an instruction, transcribe it locally with Whisper, edit the draft, optionally refine it with a provider, and deliberately deliver it to a selected destination.
 
-**My contribution:** Independent desktop development spanning recording-session ownership, cancellation, scoped project context, OS-backed key storage, a typed Electron IPC bridge, and native copy/paste delivery.
+**My contribution:** Independent continued development spanning recording-session ownership, cancellation, scoped project context, OS-backed key storage, a typed Electron IPC bridge, and native copy/paste delivery. Mira began as a collaborative hackathon prototype; original team authorship and the earlier Mira-AI history are preserved.
 
 **Tech:** Electron · React · TypeScript · Whisper · Node.js
 
@@ -111,16 +114,44 @@ A local-first visual planner that turns inspiration into editable goals, milesto
 
 ---
 
+## 🧪 More Projects & Earlier Prototypes
+
+| Project                                                           | What it explores                                                                                                                                                                                            | Stage / context                                                                                                                                                                 |
+| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **[Cosmoanalytics](https://github.com/Prarth314/Cosmoanalytics)** | Space-data exploration across asteroids, exoplanets, and meteorites, with mission-planning views, charts, 3D visuals, and data sonification. Built with React, TypeScript, Three.js, Recharts, and Tone.js. | Independent continuation of a collaborative hackathon prototype; original [team repository](https://github.com/PranavSundar/Space) and authorship are credited.                 |
+| **[TIDALHACK26](https://github.com/Prarth314/TIDALHACK26)**       | An accessibility-agent prototype exploring screen analysis, voice interaction, and desktop-control tooling using React, TypeScript, Gemini, Python, and MCP.                                                | Collaborative hackathon origin; this continuation preserves [team provenance](https://github.com/PranavSundar/TIDALHACK26). Prototype code, with no production-readiness claim. |
+| **[Mira-AI](https://github.com/Prarth314/Mira-AI)**               | Earlier voice-driven desktop and Gemini Live experiments using React/TypeScript and Electron.                                                                                                               | Historical prototype from [startupOS](https://github.com/aashrithtutuku02-stack/startupOS); continued desktop work lives in **[Mira](https://github.com/Prarth314/Mira)**.      |
+| **[Personal Portfolio](https://portfolio-cognihood.vercel.app/)** | A React/TypeScript portfolio with six project stories, experience pages, searchable navigation, and an interactive Three.js project map.                                                                    | Published website; portfolio source is private.                                                                                                                                 |
+| **[RealU Legal](https://github.com/Prarth314/realu-legal)**       | Public privacy policy and terms supporting RealU's App Store listing.                                                                                                                                       | Legal-document repository; application source is private.                                                                                                                       |
+| **[Build4good](https://github.com/Prarth314/Build4good)**         | Repository placeholder.                                                                                                                                                                                     | Currently contains only a heading; no implemented product is presented.                                                                                                         |
+
+The hackathon projects above began as team efforts. My standalone continuations retain the original history and attribution, with teammates' permission.
+
+---
+
 ## 🛠️ Tech Stack
 
 | Area                  | Technologies & Practices                                                                                 |
 | --------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Languages**         | TypeScript · JavaScript · Python · SQL                                                                   |
-| **Web & Mobile**      | React · React Native · Vite · React Router · HTML · CSS · Three.js                                       |
+| **Languages**         | TypeScript · JavaScript · Python · Java · C++ · SQL                                                      |
+| **Web & Mobile**      | React · React Native · Vite · React Router · HTML · CSS · Three.js · Recharts                            |
 | **Backend & Data**    | Node.js · Fastify · FastAPI · PostgreSQL · SQLite · Supabase                                             |
 | **AI & Retrieval**    | MediaPipe · Whisper · Facial-landmark analysis · BM25 · PDF extraction · Evidence-grounded LLM workflows |
 | **Desktop & Systems** | Electron · Typed IPC · Web Workers · Background jobs · Local-first persistence                           |
 | **Engineering**       | Git · GitHub · Vercel · Automated testing · Access control · Reproducible workflows                      |
+
+## 📚 Continuous Learning
+
+My LinkedIn lists **51 learning credentials and course completions** across **AWS, Anthropic, OpenAI, and IBM**. Selected topics include:
+
+| Provider                | Selected coursework                                                                                                                                                                          |
+| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Amazon Web Services** | AI Agent Guardrails for Production on AWS / Databases for AI; Amazon SageMaker AI; Security, Compliance, and Governance for AI Solutions; AI-DLC Foundations                                 |
+| **Anthropic**           | Building with the Claude API; Model Context Protocol: Advanced Topics; Claude in Amazon Bedrock; Claude with Google Cloud's Vertex AI; AI Fluency for Builders; Introduction to Agent Skills |
+| **OpenAI**              | Agents and Workflows; Applied AI Foundations; AI Foundations                                                                                                                                 |
+| **IBM**                 | Getting Started with Threat Intelligence and Hunting; Generative AI Essentials: Using LLMs to Work with Data; Agile Explorer; Craft Precise Prompts for AI Models                            |
+
+[View the full credential list](https://www.linkedin.com/in/prarth-gupta-97181027a/details/certifications/).
 
 ---
 
@@ -142,10 +173,34 @@ A local-first visual planner that turns inspiration into editable goals, milesto
 - Local speech tools and developer workflows
 - Constraint-aware scheduling and local-first applications
 - Reproducible research and dependable backend systems
+- Accessibility, assistive interfaces, and ways to make technical tools easier to use
+
+## 🤝 Teaching & Community
+
+| Role                   | Organization                   | Dates             | Contribution                                                                                                   |
+| ---------------------- | ------------------------------ | ----------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Volunteer**          | Radha Krishna Temple of Dallas | Jun 2026–present  | Community volunteering.                                                                                        |
+| **Mentor**             | Support Foundation             | Dec 2019–May 2021 | Worked with the founder to help children with disabilities communicate and interact with their surroundings.   |
+| **Teaching Assistant** | Kothari International School   | Sep 2017–Jun 2019 | Helped teach mathematics and English as part of an education effort serving over 300 underprivileged children. |
+
+[Volunteer experience on LinkedIn](https://www.linkedin.com/in/prarth-gupta-97181027a/details/volunteering-experiences/)
 
 ## 🎓 Education & What's Next
 
-**Texas A&M University — Computer Science** · Expected graduation: **May 2028**
+**Texas A&M University — Bachelor of Science, Computer Science**
+
+**2025–2028** · Expected graduation: **May 2028** · **GPA: 3.9/4.0**
+
+Aggie Coding Club · Project Manager
+
+<details>
+<summary>Earlier education</summary>
+
+- **Centennial High School:** August 2023–May 2025
+- **Heritage High School:** August 2021–May 2023
+- **Kothari International School:** July 2013–March 2021
+
+</details>
 
 I'm looking for **software engineering internships and applied AI opportunities** where I can contribute across product, implementation, and validation. I enjoy working with teams that care about thoughtful interfaces, dependable systems, and the people using them.
 
