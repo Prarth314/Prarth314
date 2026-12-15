@@ -8,7 +8,7 @@ I'm the **CTO & Co-Founder of Eldhamshire LLC**, an **AI Developer at RevUp AI**
 
 My work connects product design with the engineering underneath it: interfaces, APIs, databases, computer vision, local speech processing, and reproducible computation. I'm driven by finding meaningful, often overlooked ways to serve people—a motivation that also runs through my teaching, mentoring, and accessibility projects.
 
-**Open to software engineering internships and applied AI roles.**
+**Curios to develop anything and everything, shoot me a message on prarthgupta2007@gmail.com**
 
 [Portfolio](https://portfolio-cognihood.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/prarth-gupta-97181027a) · [Email](mailto:prarthgupta7@tamu.edu)
 
