@@ -202,7 +202,7 @@ Aggie Coding Club · Project Manager
 
 </details>
 
-I'm looking for **software engineering internships and applied AI opportunities** where I can contribute across product, implementation, and validation. I enjoy working with teams that care about thoughtful interfaces, dependable systems, and the people using them.
+ I enjoy working with teams that care about thoughtful interfaces, dependable systems, and the people using them.
 
 ## 🤝 Let's Connect
 
