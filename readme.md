@@ -14,7 +14,7 @@ My work connects product design with the engineering underneath it: interfaces, 
 
 ---
 
-## 💼 Experience & Leadership
+## 💼 Experience
 
 | Role                              | Organization      | Dates             | What I work on                                                                                                                                                                                        |
 | --------------------------------- | ----------------- | ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,20 +112,7 @@ A local-first visual planner that turns inspiration into editable goals, milesto
 
 [Source](https://github.com/Prarth314/Elevatria-uplift-your-life) · [Try the planner](https://elevatria-website.vercel.app) · [Case study](https://portfolio-cognihood.vercel.app/projects/elevatria)
 
----
 
-## 🧪 More Projects & Earlier Prototypes
-
-| Project                                                           | What it explores                                                                                                                                                                                            | Stage / context                                                                                                                                                                 |
-| ----------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **[Cosmoanalytics](https://github.com/Prarth314/Cosmoanalytics)** | Space-data exploration across asteroids, exoplanets, and meteorites, with mission-planning views, charts, 3D visuals, and data sonification. Built with React, TypeScript, Three.js, Recharts, and Tone.js. | Independent continuation of a collaborative hackathon prototype; original [team repository](https://github.com/PranavSundar/Space) and authorship are credited.                 |
-| **[TIDALHACK26](https://github.com/Prarth314/TIDALHACK26)**       | An accessibility-agent prototype exploring screen analysis, voice interaction, and desktop-control tooling using React, TypeScript, Gemini, Python, and MCP.                                                | Collaborative hackathon origin; this continuation preserves [team provenance](https://github.com/PranavSundar/TIDALHACK26). Prototype code, with no production-readiness claim. |
-| **[Mira-AI](https://github.com/Prarth314/Mira-AI)**               | Earlier voice-driven desktop and Gemini Live experiments using React/TypeScript and Electron.                                                                                                               | Historical prototype from [startupOS](https://github.com/aashrithtutuku02-stack/startupOS); continued desktop work lives in **[Mira](https://github.com/Prarth314/Mira)**.      |
-| **[Personal Portfolio](https://portfolio-cognihood.vercel.app/)** | A React/TypeScript portfolio with six project stories, experience pages, searchable navigation, and an interactive Three.js project map.                                                                    | Published website; portfolio source is private.                                                                                                                                 |
-| **[RealU Legal](https://github.com/Prarth314/realu-legal)**       | Public privacy policy and terms supporting RealU's App Store listing.                                                                                                                                       | Legal-document repository; application source is private.                                                                                                                       |
-| **[Build4good](https://github.com/Prarth314/Build4good)**         | Repository placeholder.                                                                                                                                                                                     | Currently contains only a heading; no implemented product is presented.                                                                                                         |
-
-The hackathon projects above began as team efforts. My standalone continuations retain the original history and attribution, with teammates' permission.
 
 ---
 
