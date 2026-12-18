@@ -142,25 +142,6 @@ My LinkedIn lists **51 learning credentials and course completions** across **AW
 
 ---
 
-## 🧠 How I Build
-
-- **Connect the whole product.** I work from the interface through APIs and data, paying attention to how each layer supports the user's next step.
-- **Make results inspectable.** Source-page citations, dataset versions, execution manifests, and reproducible findings help people check what happened.
-- **Design for failure.** Cancellation, stale-result rejection, bounded work, recovery, and visible errors are part of the experience.
-- **Keep people in control.** Camera consent, optional AI processing, editable drafts, and reviewed schedules make consequential actions deliberate.
-- **Lead while contributing.** I combine team planning and delivery with hands-on design and implementation, and credit collaborators for shared work.
-
----
-
-## 🔭 What I'm Exploring
-
-- Agentic AI security, access boundaries, and reproducible evaluation
-- Computer vision and real-time signal processing
-- Retrieval systems with traceable evidence
-- Local speech tools and developer workflows
-- Constraint-aware scheduling and local-first applications
-- Reproducible research and dependable backend systems
-- Accessibility, assistive interfaces, and ways to make technical tools easier to use
 
 ## 🤝 Teaching & Community
 
