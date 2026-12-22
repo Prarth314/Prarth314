@@ -127,7 +127,7 @@ A local-first visual planner that turns inspiration into editable goals, milesto
 | **Desktop & Systems** | Electron · Typed IPC · Web Workers · Background jobs · Local-first persistence                           |
 | **Engineering**       | Git · GitHub · Vercel · Automated testing · Access control · Reproducible workflows                      |
 
-## 📚 Continuous Learning
+## 📚 Certifications
 
 My LinkedIn lists **51 learning credentials and course completions** across **AWS, Anthropic, OpenAI, and IBM**. Selected topics include:
 
